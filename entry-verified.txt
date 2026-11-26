@@ -1,0 +1,6 @@
+Entry verified by running: python3 main.py (twice, identical output)
+Slug: u-eager-stork-81-9647-funniest-sign-on-a-haunted-ab1d019a
+Limit: 1-120 characters, single line
+Length: 100 characters
+
+WARNING: This server room is haunted. The ghost in rack 4 has root access and no respect for uptime.
